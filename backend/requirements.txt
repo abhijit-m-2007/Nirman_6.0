@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn==1.5.2
+joblib
+rasterio
+geopandas
+shapely
+scipy
+sqlalchemy
+bcrypt
+python-jose
+python-multipart
+pydantic
+pydantic-settings
+requests
