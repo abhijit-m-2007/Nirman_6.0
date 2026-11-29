@@ -8,6 +8,7 @@ from app.api.predict_routes import router as predict_router
 from app.api.reports_routes import router as reports_router
 from app.api.alerts_routes import router as alerts_router
 from app.api.weather_routes import router as weather_router
+from app.api.sms_routes import router as sms_router
 from app.risk_store import get_store
 from app.db.database import engine, Base
 from app.db import models
@@ -35,6 +36,7 @@ app.include_router(predict_router)
 app.include_router(reports_router)
 app.include_router(alerts_router)
 app.include_router(weather_router)
+app.include_router(sms_router)
 
 
 @app.get("/health")

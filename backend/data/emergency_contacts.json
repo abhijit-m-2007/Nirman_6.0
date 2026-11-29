@@ -1,0 +1,29 @@
+[
+  {
+    "id": "SUB-001",
+    "name": "Rishi (Primary Alert Recipient)",
+    "phone": "+91XXXXXXXXXX",
+    "location": "All NER Sectors",
+    "state": "All",
+    "role": "Incident Commander / Citizen",
+    "active": true
+  },
+  {
+    "id": "SUB-002",
+    "name": "Sikkim SDMA Operations Desk",
+    "phone": "+919876543210",
+    "location": "Gangtok Ridge",
+    "state": "Sikkim",
+    "role": "Disaster Response Unit",
+    "active": true
+  },
+  {
+    "id": "SUB-003",
+    "name": "Assam ASDMA Haflong Field Unit",
+    "phone": "+919876543211",
+    "location": "Dima Hasao (Haflong)",
+    "state": "Assam",
+    "role": "Emergency Transit Control",
+    "active": true
+  }
+]

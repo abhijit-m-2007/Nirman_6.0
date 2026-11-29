@@ -35,3 +35,17 @@ class Alert(Base):
     longitude = Column(Float, nullable=True)
     issued_by = Column(String, nullable=False)
     created_at = Column(DateTime, default=datetime.utcnow)
+
+class SMSBroadcast(Base):
+    __tablename__ = "sms_broadcasts"
+    id = Column(Integer, primary_key=True, index=True)
+    broadcast_id = Column(String, index=True, nullable=False)
+    location_name = Column(String, nullable=True)
+    state = Column(String, nullable=True)
+    risk_level = Column(String, nullable=True)
+    target_language = Column(String, nullable=False)
+    original_message = Column(String, nullable=False)
+    translated_message = Column(String, nullable=False)
+    subscribers_reached = Column(Integer, default=1)
+    gateway = Column(String, default="BhuRakshak Cell-Broadcast")
+    created_at = Column(DateTime, default=datetime.utcnow)

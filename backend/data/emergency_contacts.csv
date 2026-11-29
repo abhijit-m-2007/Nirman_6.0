@@ -1,0 +1,4 @@
+id,name,phone,location,state,role,active
+SUB-001,Rishi (Primary Alert Recipient),+91XXXXXXXXXX,All NER Sectors,All,Incident Commander / Citizen,true
+SUB-002,Sikkim SDMA Operations Desk,+919876543210,Gangtok Ridge,Sikkim,Disaster Response Unit,true
+SUB-003,Assam ASDMA Haflong Field Unit,+919876543211,Dima Hasao (Haflong),Assam,Emergency Transit Control,true
